@@ -63,11 +63,7 @@
 
 旧版は過程の記録として残しています。閲覧は上の入口（最新版）をご利用ください。
 
-- [iwata_dashboard_v2.html](reports/iwata_dashboard_v2.html)（CSV連携版）：スクリプトと対になる再現確認用。一部のCSVが配布物に含まれていないため、該当する指標は「—」表示になります
-- [iwata_dashboard.html](reports/iwata_dashboard.html)（ダッシュボード v1）：校正前の版
-- [iwata_gis_map.html](reports/iwata_gis_map.html)（GISマップ v1）と [iwata_gis_prototype.html](reports/iwata_gis_prototype.html)（試作版）
 - v1レポート一式は `reports/_archive/` にあります
-
 ## ライセンス
 
 収録データは各出典の利用条件に従います（例：仮想街いわた 公共施設情報は CC BY 3.0、出典は各 metadata に記載）。
